@@ -23,9 +23,10 @@ const projectsList: ProjectListType[] = [
         description: "A full-stack food delivery application clone featuring restaurant browsing, menu management, cart functionality, and order tracking. Built with modern web technologies for seamless user experience."
     },
 ]
-export const Projects = () => {
+export const Projects = ({extraTitle}: {extraTitle?: string}) => {
     return <div className="mt-10">
-        <h1 className="mb-4 tracking-tight font-medium text-neutral-600">I love building things</h1>
+        <h1 className="mb-2 tracking-tight font-medium text-neutral-600">I love building things</h1>
+        {extraTitle && <h1 className="font-medium text-neutral-600 mb-4">{extraTitle}</h1>}
         <div className="grid grid-cols-3 gap-2">
             {projectsList.map((p) => <Card key={p.title} item={p}/>)}
         </div>
@@ -41,7 +42,7 @@ const Card = ({item}: {
         </div>
         <div className="flex flex-col mt-5">
             <h1 className="font-medium text-neutral-500">{item.title}</h1>
-            <p className="text-neutral-400 mt-1 text-sm ">{item.description}</p>
+            <p className="text-neutral-400 mt-1 text-sm  max-h-20 ">{item.description}</p>
         </div>
     </div>
 }

@@ -19,10 +19,10 @@ export default function Home() {
         I enjoy solving complex problems across UI, APIs, and infrastructure, and I care deeply about performance, DX, and product polish. I'm also an AI engineer, building in the AI and DeFi space with a strong focus on real-world impact.
       </p>
     </div>
-    <Projects/>
+    <Projects />
     <div className="my-10">
       <h1 className="font-medium">CONTACT</h1>
-      <p className="text-neutral-500 max-w-2xl mt-2">Want to build something together? Hit me up on Email or X. Let's create something that doesn't end up in the GitHub graveyard.</p>
+      <p className="text-neutral-500 max-w-2xl mt-2 ">Want to build something together? Hit me up on Email or X. Let's create something that doesn't end up in the GitHub graveyard.</p>
     </div>
    </div>
   );
